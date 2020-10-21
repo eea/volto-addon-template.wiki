@@ -1,11 +1,11 @@
-* Click on the [Use this template](https://github.com/eea/volto-addon-template/generate) button available on this repository.
+* [Create a new repository from volto-addon-template](https://github.com/eea/volto-addon-template/generate)
 * Clone your new repository on your local machine like:
 ```
 $ git clone https://github.com/eea/volto-custom-addon
+$ cd volto-custom-addon
 ```
 * Bootstrap
 ```
-$ cd volto-custom-addon
 $ yarn bootstrap
 ```
 * See changes and commit:
