@@ -35,6 +35,7 @@
 
    ```
    git diff
-   git commit -am "Initial commit"
+   git add .
+   git commit -m "Initial commit"
    git push
    ```
