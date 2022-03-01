@@ -39,3 +39,10 @@
    git commit -m "Initial commit"
    git push
    ```
+
+1. Add develop branch:
+
+   ```
+   git checkout -b develop
+   git push -u origin develop
+   ```
